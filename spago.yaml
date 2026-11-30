@@ -11,9 +11,8 @@ workspace:
       ref: "7945d3f"
       dependencies: [prelude]
     hyrule:
-      git: "https://github.com/mikesol/purescript-hyrule.git"
-      # ref: "bf0833f"
-      ref: "v2.5.1"
+      git: "https://github.com/bneiswander/purescript-hyrule.git"
+      ref: "765dd46"
       dependencies:
         - effect
         - avar
